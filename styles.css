@@ -785,12 +785,6 @@ body.lb-open{ overflow: hidden; }
   .hero-figure .frame{
     height: clamp(340px, 46vh, 520px);
   }
-  .hero-side{
-    display: block;
-    right: auto;
-    left: clamp(8px, 1.6vw, 34px);
-    top: clamp(120px, 20vh, 210px);
-  }
   .collection{
     grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
     gap: clamp(40px, 5.5vw, 88px);
@@ -809,6 +803,17 @@ body.lb-open{ overflow: hidden; }
   }
   .studio-body{ grid-column: 2; }
   .studio-points{ grid-column: 1 / -1; margin-top: clamp(20px, 3vw, 44px); }
+}
+
+/* the quiet vertical margin note needs a real left margin to sit in,
+   so it returns only when the shell leaves one */
+@media (min-width: 1180px){
+  .hero-side{
+    display: block;
+    right: auto;
+    left: clamp(8px, 1.6vw, 34px);
+    top: clamp(120px, 20vh, 210px);
+  }
 }
 
 /* ── hero · mobile first screen ─────────────────────────────
