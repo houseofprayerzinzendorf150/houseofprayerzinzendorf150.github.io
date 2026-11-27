@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="우디우시">
+  <rect width="32" height="32" fill="#2C221E"/>
+  <polygon points="16,5.2 25.4,10.6 25.4,21.4 16,26.8 6.6,21.4 6.6,10.6"
+           fill="none" stroke="#E9DCCB" stroke-width="1.6" stroke-linejoin="round"/>
+  <g fill="#C99B72">
+    <circle cx="16" cy="12.6" r="1.5"/>
+    <circle cx="16" cy="19.4" r="1.5"/>
+    <circle cx="19.2" cy="14.1" r="1.5"/>
+    <circle cx="19.2" cy="17.9" r="1.5"/>
+    <circle cx="12.8" cy="14.1" r="1.5"/>
+    <circle cx="12.8" cy="17.9" r="1.5"/>
+  </g>
+  <circle cx="16" cy="16" r="1.5" fill="#2C221E"/>
+</svg>
