@@ -3,6 +3,11 @@
 원목 소품 공방 **우디우시**의 작품 소개용 원페이지 사이트입니다.
 결제·장바구니 없이 작품과 가격을 보여주고, 문의는 인스타그램 DM으로 연결합니다.
 
+**홈페이지 주소:** https://yongd1045-netizen.github.io/WOODY_WOODSY/
+**저장소:** https://github.com/yongd1045-netizen/WOODY_WOODSY
+
+이 저장소는 GitHub Pages로 바로 게시되어 있습니다. 아래 파일을 고쳐서 올리면(push) 1~2분 뒤 홈페이지에 그대로 반영됩니다.
+
 ## 폴더 구성
 
 ```
