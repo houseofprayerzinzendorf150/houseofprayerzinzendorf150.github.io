@@ -52,7 +52,53 @@
     reveals.forEach(function (el) { io.observe(el); });
   }
 
-  /* ── lightbox ─────────────────────────────────────────── */
+  /* ── collection categories ────────────────────────────── */
+  var cats = document.getElementById('cats');
+  var catItems = Array.prototype.slice.call(document.querySelectorAll('.collection-item'));
+  var catStatus = document.getElementById('catsStatus');
+
+  function markFirstVisible() {
+    var first = true;
+    catItems.forEach(function (item) {
+      item.classList.toggle('is-first', !item.hidden && first);
+      if (!item.hidden) first = false;
+    });
+  }
+
+  function filterCollection(key, label) {
+    var shown = 0;
+    catItems.forEach(function (item) {
+      var on = key === 'all' || item.getAttribute('data-category') === key;
+      item.hidden = !on;
+      if (on) {
+        item.classList.add('is-visible');
+        shown++;
+      }
+    });
+    markFirstVisible();
+
+    var buttons = cats.querySelectorAll('.cat');
+    Array.prototype.forEach.call(buttons, function (btn) {
+      var on = btn.getAttribute('data-filter') === key;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+
+    if (catStatus) catStatus.textContent = label + ' ' + shown + '점을 보고 있습니다.';
+  }
+
+  if (cats && catItems.length) {
+    markFirstVisible();
+    cats.addEventListener('click', function (e) {
+      var btn = e.target.closest('.cat');
+      if (!btn) return;
+      var key = btn.getAttribute('data-filter');
+      var label = (btn.textContent || '').replace(/\s*\d+\s*$/, '').trim();
+      filterCollection(key, label);
+    });
+  }
+
+  /* ── lightbox ────────────────────────────────────────── */
   var lb = document.getElementById('lightbox');
   var lbImg = document.getElementById('lbImg');
   var lbCap = document.getElementById('lbCap');

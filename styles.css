@@ -400,8 +400,68 @@ button{ font: inherit; color: inherit; }
 
 .section-head{
   max-width: 620px;
-  margin-bottom: clamp(48px, 7vw, 88px);
+  margin-bottom: clamp(30px, 3.6vw, 48px);
 }
+
+/* visually hidden, still read by screen readers */
+.sr-only{
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── collection categories ───────────────────────────────── */
+.cats{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 clamp(40px, 5vw, 64px);
+  padding-bottom: clamp(16px, 2.2vw, 24px);
+  border-bottom: 1px solid var(--line);
+}
+
+.cat{
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  min-height: 44px;
+  padding: 11px 16px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: .03em;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .35s var(--ease), color .35s var(--ease),
+              border-color .35s var(--ease);
+}
+.cat:hover{
+  border-color: rgba(35,31,28,.42);
+  color: var(--ink);
+}
+.cat.is-active{
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+.cat-count{
+  font-size: 12.5px;
+  font-weight: 400;
+  letter-spacing: .04em;
+  line-height: 1.2;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+.cat.is-active .cat-count{ color: rgba(247,245,240,.7); }
 
 /* ── collection ──────────────────────────────────────────── */
 .collection{
@@ -410,7 +470,9 @@ button{ font: inherit; color: inherit; }
   gap: clamp(30px, 4.5vw, 64px);
   align-items: start;
 }
-.collection + .collection{
+.collection-item[hidden]{ display: none; }
+/* every visible item except the first one shown gets the gallery rhythm */
+.collection-item:not(.is-first):not([hidden]){
   margin-top: clamp(76px, 10vw, 148px);
   padding-top: clamp(76px, 10vw, 148px);
   border-top: 1px solid var(--line);
@@ -484,6 +546,26 @@ button{ font: inherit; color: inherit; }
 
 /* two-photo sets keep the strip even (Collection 04) */
 .thumbs.thumbs-2{ grid-template-columns: repeat(2, 1fr); }
+
+/* Collection 05 — the flower rim sits close to both edges of the frame,
+   so this photo is shown whole: no edge fade, no crop, at any size. */
+.media-main.media-soban{
+  -webkit-mask-image: none;
+  mask-image: none;
+  background: var(--paper);
+}
+.media-main.media-soban img{
+  aspect-ratio: 1080 / 1304;
+  object-fit: contain;
+  background: var(--paper);
+}
+.media-main.media-soban:hover img{ transform: none; }
+
+.thumbs.thumbs-soban img{
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: var(--paper);
+}
 
 .collection-copy{ min-width: 0; }
 
@@ -913,8 +995,14 @@ body.lb-open{ overflow: hidden; }
   .head-actions .ig-link span{ display: none; }
 }
 
+@media (max-width: 520px){
+  .cats{ display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .cat{ justify-content: center; padding: 11px 10px; }
+}
+
 @media (max-width: 430px){
   .btn{ padding: 16px 20px; }
+  .cat{ gap: 7px; }
   .species-strip{ font-size: 13px; letter-spacing: .12em; gap: 10px 12px; }
   .contact-note{ font-size: 13px; letter-spacing: .08em; padding-inline: 6px; }
   .species-strip span:last-of-type,
