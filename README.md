@@ -3,10 +3,11 @@
 원목 소품 공방 **우디우시**의 작품 소개용 원페이지 사이트입니다.
 결제·장바구니 없이 작품과 가격을 보여주고, 문의는 인스타그램 DM으로 연결합니다.
 
-**홈페이지 주소:** https://woodywoodsy.github.io/WOODY_WOODSY/
-**저장소:** https://github.com/woodywoodsy/WOODY_WOODSY
+**홈페이지 주소:** https://woodywoodsy.github.io/
+**저장소:** https://github.com/woodywoodsy/woodywoodsy.github.io
 
 이 저장소는 GitHub Pages로 바로 게시되어 있습니다. 아래 파일을 고쳐서 올리면(push) 1~2분 뒤 홈페이지에 그대로 반영됩니다.
+저장소 이름이 `woodywoodsy.github.io` 이므로 주소 끝에 저장소 이름이 붙지 않는 짧은 주소로 열립니다.
 
 ## 폴더 구성
 
@@ -15,8 +16,6 @@ index.html        홈페이지 본문 (글·가격·사진 순서)
 styles.css        디자인(색·여백·글꼴)
 script.js         메뉴, 사진 크게 보기, 스크롤 효과
 images/           작품 사진 6장 + 파비콘
-preview.png       PC 화면 미리보기
-preview-mobile.png 모바일 화면 미리보기
 ```
 
 ## 자주 바꾸는 곳
@@ -34,13 +33,13 @@ preview-mobile.png 모바일 화면 미리보기
 - 먹색 글자 `#231F1C`
 - 나무색 강조 `#7C5B3F`
 
-## 무료로 인터넷에 올리기 (예: GitHub Pages)
+## 고치고 올리기
 
-1. GitHub에 새 저장소를 만들고 이 폴더 안의 파일을 모두 올립니다.
-2. 저장소 **Settings → Pages** 에서 Branch를 `main`, 폴더를 `/ (root)` 로 지정합니다.
-3. 잠시 뒤 `https://<아이디>.github.io/<저장소이름>/` 주소로 열립니다.
+1. 파일을 수정합니다.
+2. `git add -A && git commit -m "수정 내용" && git push origin main` 으로 올립니다.
+3. 1~2분 뒤 https://woodywoodsy.github.io/ 에 반영됩니다. (사진·스타일을 바꿨는데 그대로면 브라우저 새로고침)
 
-도메인(`.com`, `.kr`)을 따로 사지 않으면 비용은 들지 않습니다.
+GitHub Pages는 공개 저장소에서 무료로 쓸 수 있고, 도메인(`.com`, `.kr`)을 따로 사지 않으면 비용은 들지 않습니다.
 
 ## 확인한 것
 
