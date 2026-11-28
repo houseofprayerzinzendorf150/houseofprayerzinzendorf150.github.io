@@ -701,6 +701,109 @@ button{ font: inherit; color: inherit; }
   word-break: keep-all;
 }
 
+/* ── about ──────────────────────────────────────────────── */
+.section-about{
+  border-top: 1px solid var(--line-soft);
+}
+
+.about-head{ max-width: 780px; }
+
+.about-title{
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+/* one unhurried column, generous margins — the reading flow of the about page */
+.about-flow{
+  max-width: 660px;
+  margin-top: clamp(46px, 6vw, 84px);
+}
+
+.about-block + .about-block{
+  margin-top: clamp(54px, 6.5vw, 92px);
+  padding-top: clamp(54px, 6.5vw, 92px);
+  border-top: 1px solid var(--line-soft);
+}
+
+.about-kicker{
+  margin: 0 0 20px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: .16em;
+  line-height: 1.5;
+  color: var(--wood);
+}
+.about-kicker .en{ text-transform: uppercase; letter-spacing: .2em; }
+
+.about-sub{
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(1.3rem, 2.2vw, 1.62rem);
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.about-statement{
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(1.16rem, 2.1vw, 1.42rem);
+  line-height: 1.9;
+  letter-spacing: -0.005em;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.about-body{
+  margin: 26px 0 0;
+  color: var(--ink-soft);
+  font-size: 16.5px;
+  line-height: 1.85;
+  word-break: keep-all;
+}
+
+.about-list{
+  list-style: none;
+  margin: clamp(32px, 4vw, 46px) 0 0;
+  padding: 0;
+}
+.about-list li{
+  position: relative;
+  padding: 13px 0 13px 22px;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 15.8px;
+  line-height: 1.7;
+  color: var(--ink-body);
+  word-break: keep-all;
+}
+.about-list li:first-child{ border-top: 1px solid var(--line-soft); }
+.about-list li::before{
+  content: "·";
+  position: absolute;
+  left: 3px;
+  top: 13px;
+  color: var(--wood);
+  font-weight: 700;
+}
+
+.about-note{
+  margin: 26px 0 0;
+  font-size: 13.5px;
+  line-height: 1.7;
+  letter-spacing: .01em;
+  color: var(--ink-muted);
+  word-break: keep-all;
+}
+
 /* ── contact ─────────────────────────────────────────────── */
 .section-contact{
   background: #231F1C;
