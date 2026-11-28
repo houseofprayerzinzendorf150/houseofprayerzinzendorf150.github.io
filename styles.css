@@ -702,10 +702,6 @@ button{ font: inherit; color: inherit; }
 }
 
 /* ── about ──────────────────────────────────────────────── */
-.section-about{
-  border-top: 1px solid var(--line-soft);
-}
-
 .about-head{ max-width: 780px; }
 
 .about-title{
@@ -756,20 +752,21 @@ button{ font: inherit; color: inherit; }
   margin: 0;
   font-family: var(--display);
   font-weight: 400;
-  font-size: clamp(1.16rem, 2.1vw, 1.42rem);
-  line-height: 1.9;
+  font-size: clamp(1.22rem, 2.2vw, 1.52rem);
+  line-height: 1.85;
   letter-spacing: -0.005em;
   color: var(--ink);
   word-break: keep-all;
 }
 
 .about-body{
-  margin: 26px 0 0;
+  margin: 30px 0 0;
   color: var(--ink-soft);
   font-size: 16.5px;
   line-height: 1.85;
   word-break: keep-all;
 }
+.about-statement + .about-body{ margin-top: 32px; }
 
 .about-list{
   list-style: none;
@@ -1019,6 +1016,9 @@ body.lb-open{ overflow: hidden; }
    and the figure slots in between the title and the lead.
    The desktop two-column grid above is left untouched. */
 @media (max-width: 899px){
+  /* anchored sections land just under the fixed header instead of against it */
+  #work, #studio, #about, #contact{ scroll-margin-top: 30px; }
+
   .hero{
     padding-top: 104px;
     padding-bottom: clamp(36px, 7vw, 64px);
