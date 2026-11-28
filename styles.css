@@ -482,6 +482,9 @@ button{ font: inherit; color: inherit; }
 }
 .thumbs button:hover img{ transform: scale(1.03); }
 
+/* two-photo sets keep the strip even (Collection 04) */
+.thumbs.thumbs-2{ grid-template-columns: repeat(2, 1fr); }
+
 .collection-copy{ min-width: 0; }
 
 .collection-title{
@@ -512,6 +515,15 @@ button{ font: inherit; color: inherit; }
   font-size: clamp(1.35rem, 2.1vw, 1.6rem);
   letter-spacing: .01em;
   color: var(--ink);
+}
+
+.price-note{
+  margin: 12px 0 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  letter-spacing: .005em;
+  color: var(--ink-muted);
+  word-break: keep-all;
 }
 
 .collection-desc{
