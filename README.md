@@ -9,7 +9,7 @@
 index.html        홈페이지 본문 (글·가격·사진 순서)
 styles.css        디자인(색·여백·글꼴)
 script.js         메뉴, 사진 크게 보기, 스크롤 효과
-images/           작품 사진 12장 + 파비콘
+images/           작품 사진 16장 + 파비콘
 preview.png       PC 화면 미리보기
 preview-mobile.png 모바일 화면 미리보기
 ```
@@ -19,8 +19,8 @@ preview-mobile.png 모바일 화면 미리보기
 | 바꾸고 싶은 것 | 파일 | 방법 |
 |---|---|---|
 | 인스타그램 주소 | `index.html` | `https://www.instagram.com/woody_woodsy/` 를 모두 바꾸기 (링크 6곳) |
-| 작품 이름·가격 | `index.html` | `꽃 육각 원목 합`, `58,000원`, `타원형 원목 소품 트레이`, `34,000원`, `띠자개 호두나무 합`, `128,000원`, `원목 꽃 소반`, `240,000원` 을 찾아 수정 |
-| 작품 분류 탭 | `index.html` | `class="cat"` 버튼의 이름과 `data-filter`(all·tray·box·soban), 각 작품의 `data-category` 를 맞춰 수정 |
+| 작품 이름·가격 | `index.html` | `꽃 육각 원목 합`, `58,000원`, `타원형 원목 소품 트레이`, `34,000원`, `띠자개 호두나무 합`, `128,000원`, `원목 꽃 소반`, `240,000원`, `원목 컵 커버`, `24,000원` 을 찾아 수정 |
+| 작품 분류 탭 | `index.html` | `class="cat"` 버튼의 이름과 `data-filter`(all·tray·box·soban·cup), 각 작품의 `data-category` 를 맞춰 수정 |
 | 작품 설명 | `index.html` | `collection-desc` 문단 |
 | 작가 소개 글 | `index.html` | `id="about"` 섹션 안의 `about-body`·`about-statement` 문단과 `about-list` 목록 (지금은 초안) |
 | 사진 | `images/` | 같은 파일 이름으로 사진을 바꿔 넣으면 그대로 반영됩니다 |
@@ -42,6 +42,6 @@ preview-mobile.png 모바일 화면 미리보기
 ## 확인한 것
 
 - PC(1440px), 모바일(390px)에서 가로 스크롤 없음
-- 사진 12장 모두 정상 표시, 깨진 이미지 없음
-- 분류 탭(전체·트레이·쟁반·합·박스·소반) 전환과 사진 크게 보기 동작 확인
+- 사진 16장 모두 정상 표시, 깨진 이미지 없음
+- 분류 탭(전체·트레이·쟁반·합·박스·소반·컵 커버) 전환과 사진 크게 보기 동작 확인
 - 사진 크게 보기(좌우 넘기기·ESC 닫기), 모바일 메뉴 동작 확인
